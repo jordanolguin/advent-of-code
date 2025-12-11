@@ -14,7 +14,7 @@ function readInput(day: number): string {
 
 function part1(input: string): number {
     let startingPosition = 50;
-    let zeroCount = 0;
+    let zeroCount: number = 0;
     const moves: string[] = input.split('\n');
 
     for (let i: number = 0; i < moves.length; i++) {
